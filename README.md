@@ -2,7 +2,7 @@
 
 A bit-exact memory-polynomial digital predistorter (DPD) designed in SystemVerilog, verified against a Python fixed-point model, and run in a closed learning loop on a PYNQ-Z2 (Zynq-7020) board. The power amplifier (PA) and feedback path are simulated in Python.
 
-**Authors:** Anirudh Kulkarni and Peta Sai Sri Harshith
+**Authors:** [Anirudh Kulkarni](https://github.com/Anirudh-Kulkarnii) and [Peta Sai Sri Harshith](https://github.com/harshithpeta11)
 **Project Guide:** Shanthi P
 **Institution:** RV College of Engineering, Bengaluru
 
