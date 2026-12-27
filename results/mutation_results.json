@@ -1,0 +1,9 @@
+{
+ "no_rounding_constant": "CAUGHT",
+ "swap_ignored": "CAUGHT",
+ "wrong_tap_order": "CAUGHT",
+ "shift_ignored": "CAUGHT",
+ "no_saturation": "CAUGHT",
+ "backpressure_ignored": "CAUGHT",
+ "valid_not_gated_counter": "CAUGHT"
+}

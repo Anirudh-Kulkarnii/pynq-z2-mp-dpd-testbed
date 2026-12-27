@@ -1,0 +1,232 @@
+[
+ {
+  "name": "waveform length <= 2^14",
+  "ok": true,
+  "info": 15344
+ },
+ {
+  "name": "waveform unit RMS",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "waveform reproducible (same seed)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "different seed differs",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "input ACPR floor < -65 dBc",
+  "ok": true,
+  "info": "-68.6"
+ },
+ {
+  "name": "perfect-channel EVM ~0",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "EVM/NMSE invariant to complex gain",
+  "ok": true,
+  "info": "-300 dB"
+ },
+ {
+  "name": "NMSE matches injected noise (-40 dB +-1)",
+  "ok": true,
+  "info": "-40.02"
+ },
+ {
+  "name": "pa_saleh is nonlinear (ACPR > -45 dBc before DPD)",
+  "ok": true,
+  "info": "-28.7"
+ },
+ {
+  "name": "pa_saleh deterministic",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "pa_gmp is nonlinear (ACPR > -45 dBc before DPD)",
+  "ok": true,
+  "info": "-31.9"
+ },
+ {
+  "name": "pa_gmp deterministic",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "GMP PA causal (future samples do not change the past)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "apply_mp == basis @ c",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "identity coeffs pass-through",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "MPModel.apply == apply_mp",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "basis index = i_p*M+m, term x[n-m]|x[n-m]|^(p-1)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "GMP-S has 29 coefficients",
+  "ok": true,
+  "info": 29
+ },
+ {
+  "name": "GMP identity pass-through",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "GMP-L has 55 coefficients",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "LS recovers exact coefficients",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "LS condition number reported",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "ILA pa_saleh: ACPR < -65 dBc on UNSEEN waveform",
+  "ok": true,
+  "info": "-68.5"
+ },
+ {
+  "name": "ILA pa_saleh: EVM < 0.05% on unseen waveform",
+  "ok": true,
+  "info": "0.010"
+ },
+ {
+  "name": "ILA pa_saleh: reproducible",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "ILA pa_saleh: peak ratio < 1 (no expansion beyond input peak)",
+  "ok": true,
+  "info": "0.65"
+ },
+ {
+  "name": "ILA pa_gmp: ACPR < -65 dBc on UNSEEN waveform",
+  "ok": true,
+  "info": "-68.0"
+ },
+ {
+  "name": "ILA pa_gmp: EVM < 0.1% on unseen waveform",
+  "ok": true,
+  "info": "0.043"
+ },
+ {
+  "name": "ILA pa_gmp: reproducible",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "ILA pa_gmp: peak ratio < 1 (no expansion beyond input peak)",
+  "ok": true,
+  "info": "0.63"
+ },
+ {
+  "name": "alignment d=7.3: delay error < 0.01 sample",
+  "ok": true,
+  "info": "-0.0003"
+ },
+ {
+  "name": "alignment ph=37: phase error < 0.5 deg",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "alignment d=-3.8: delay error < 0.01 sample",
+  "ok": true,
+  "info": "+0.0000"
+ },
+ {
+  "name": "alignment ph=-120: phase error < 0.5 deg",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "alignment d=12.45: delay error < 0.01 sample",
+  "ok": true,
+  "info": "-0.0003"
+ },
+ {
+  "name": "alignment ph=170: phase error < 0.5 deg",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "delay_signal integer shift exact",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "bit-true fixed-point within 1 dB ACPR of float",
+  "ok": true,
+  "info": "-68.3 vs -68.3"
+ },
+ {
+  "name": "fixed-point trained case: zero saturation events",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "bit-true model deterministic",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "dequantize(quantize(c)) close to c",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "cost grows with model size",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "MP(P7,M5) latency estimate == 19",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "RTL: all executed testbenches PASS",
+  "ok": true,
+  "info": "7 runs"
+ },
+ {
+  "name": "RTL: measured latency == 19",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "name": "RTL: Verilator lint has 0 errors",
+  "ok": true,
+  "info": ""
+ }
+]

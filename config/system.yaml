@@ -1,0 +1,44 @@
+# System configuration (software simulation only; no hardware involved). PyYAML needs floats like 1.2288e+8.
+waveform:
+  modulation: 64qam
+  sample_rate_hz: 1.2288e+8
+  oversampling: 4
+  base_sample_rate_hz: 3.072e+7
+  n_fft_base: 512
+  n_active_subcarriers: 300      # 300 x 60 kHz = 18 MHz occupied in a 20 MHz channel
+  cp_base: 36
+  n_symbols: 7                   # 7 x 2192 = 15344 samples <= 2^14
+  window_len: 72                 # raised-cosine symbol-edge overlap (<= CP)
+  papr_clip_db: null
+  max_samples: 16384
+seeds: {train: 1001, test: 2002, feedback_noise: 3003}
+metrics:
+  channel_bw_hz: 1.8e+7
+  adjacent_offsets_hz: [2.0e+7, 4.0e+7]
+  welch_nperseg: 2048
+  welch_noverlap: 1024
+dpd:
+  orders: [1, 3, 5, 7]
+  memory: 5
+  ila_iterations: 4
+  target_gain_mode: peak_limited
+  target_peak_fraction: 0.85
+  cond_warn: 1.0e+6
+  cond_fail: 1.0e+12
+  ridge_rel: 1.0e-6
+  coef_abs_max: 50.0
+  output_peak_ratio_max: 4.0
+  rollback_tol_db: 0.5
+  rollback_margin_db: 10.0
+pa:
+  active: saleh                  # saleh | gmp
+  saleh: config/pa_saleh.yaml
+  gmp: config/pa_gmp.yaml
+fixedpoint: {in_w: 16, in_frac: 15, fs_in: 4.0, env_w: 21, env_frac: 18, basis_w: 18, basis_frac: 17, coef_w: 18, coef_frac: 15, s_max: 8, out_w: 16, out_frac: 15}
+loop:
+  feedback_snr_db: 60.0
+  axi_clk_hz: 1.0e+8             # ASSUMPTION
+  axi_cycles_per_write: 4        # ASSUMPTION
+  pl_clk_hz: 2.4576e+8           # ASSUMPTION
+drift: {baseline_blocks: 6, nmse_margin_db: 6.0, pred_margin_db: 6.0, amam_floor_db: 0.05, ampm_floor_deg: 0.3, power_margin_db: 0.5}
+selection: {acpr_target_dbc: -65.0, evm_target_pct: 0.1, mild_acpr_dbc: -45.0, severe_acpr_dbc: -30.0, validation_seed: 9001}

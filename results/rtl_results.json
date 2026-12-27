@@ -1,0 +1,65 @@
+{
+ "tests": [
+  {
+   "name": "units",
+   "result": "PASS",
+   "detail": "TB_UNITS RESULT PASS",
+   "latency_cycles": null,
+   "wall_s": 1.0
+  },
+  {
+   "name": "e2e_identity_cont",
+   "result": "PASS",
+   "detail": "TB_E2E case=identity stall=0 N=1000 RESULT PASS (outputs 1000, mismatches 0, counters match golden, tlast on last sample, split AW/W write ok)",
+   "latency_cycles": 19,
+   "wall_s": 0.5
+  },
+  {
+   "name": "e2e_identity_stall",
+   "result": "PASS",
+   "detail": "TB_E2E case=identity stall=1 N=1000 RESULT PASS (outputs 1000, mismatches 0, counters match golden, tlast on last sample, split AW/W write ok)",
+   "latency_cycles": null,
+   "wall_s": 0.3
+  },
+  {
+   "name": "e2e_trained_cont",
+   "result": "PASS",
+   "detail": "TB_E2E case=trained stall=0 N=4000 RESULT PASS (outputs 4000, mismatches 0, counters match golden, tlast on last sample, split AW/W write ok)",
+   "latency_cycles": 19,
+   "wall_s": 7.7
+  },
+  {
+   "name": "e2e_trained_stall",
+   "result": "PASS",
+   "detail": "TB_E2E case=trained stall=1 N=4000 RESULT PASS (outputs 4000, mismatches 0, counters match golden, tlast on last sample, split AW/W write ok)",
+   "latency_cycles": null,
+   "wall_s": 7.2
+  },
+  {
+   "name": "e2e_stress_cont",
+   "result": "PASS",
+   "detail": "TB_E2E case=stress stall=0 N=4000 RESULT PASS (outputs 4000, mismatches 0, counters match golden, tlast on last sample, split AW/W write ok)",
+   "latency_cycles": 19,
+   "wall_s": 8.6
+  },
+  {
+   "name": "e2e_stress_stall",
+   "result": "PASS",
+   "detail": "TB_E2E case=stress stall=1 N=4000 RESULT PASS (outputs 4000, mismatches 0, counters match golden, tlast on last sample, split AW/W write ok)",
+   "latency_cycles": null,
+   "wall_s": 8.2
+  }
+ ],
+ "iverilog_compile": {
+  "rc": 0,
+  "warnings": 0
+ },
+ "verilator_lint": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 0,
+  "width_warnings_suppressed": true,
+  "tail": []
+ },
+ "all_pass": true
+}

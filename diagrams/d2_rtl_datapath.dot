@@ -1,0 +1,6 @@
+digraph G { rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="Helvetica", fontsize=11]; edge [fontname="Helvetica", fontsize=9];
+ in [label="AXI-Stream in\n{im,re} Q1.15\n(stage 1 register)"]; poly [label="polynomial_generator\n8 stages: |x|^2, env,\nx|x|^(p-1), p=1,3,5,7", fillcolor="#fde9c9"]; dl [label="delay_line x4\nM=5 taps each"]; cm [label="complex_multiplier x20\n2 stages, shift per order", fillcolor="#fde9c9"];
+ acc [label="accumulator\nadder tree, 5 levels"]; accq [label="register"]; sr [label="saturation_rounding\nQ1.15 out"]; out [label="AXI-Stream out\n(output register,\ntlast)"];
+ cb [label="coefficient_bank\ndouble buffered\nshadow -> active (swap)", fillcolor="#e3f3e0"]; axl [label="axi_lite_interface\nregisters, counters", fillcolor="#e3f3e0"]; fsm [label="controller_fsm", fillcolor="#e3f3e0"]; st [label="status_registers\nsaturation counters", fillcolor="#e3f3e0"];
+ in -> poly -> dl -> cm -> acc -> accq -> sr -> out; cb -> cm [label="coef"]; axl -> cb; axl -> fsm; fsm -> cb [label="swap"]; sr -> st [style=dashed]; poly -> st [style=dashed]; st -> axl [style=dashed];
+ label="dpd_top: 1 sample/clock, latency 19 cycles, back-pressure on the whole pipeline"; labelloc=b; fontname="Helvetica"; }

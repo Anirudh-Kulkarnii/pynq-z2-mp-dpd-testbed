@@ -1,0 +1,5 @@
+digraph G { rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="Helvetica"]; edge [fontname="Helvetica", fontsize=10];
+ wf [label="64-QAM CP-OFDM\nwaveform x[n]\n122.88 MS/s"]; dpd [label="MP-DPD\n(RTL on FPGA / Python model)", fillcolor="#fde9c9"]; pa [label="PA model\n(Saleh / GMP)\nsimulation only", fillcolor="#f3d6d6"];
+ fb [label="Feedback path\ngain, phase, delay, noise"]; al [label="Auto delay/phase\nalignment (Novelty 2)"]; ila [label="ILA least squares / RLS\n(Python)"]; sel [label="Drift monitor (Novelty 1)\nModel selector (Novelty 3)"];
+ wf -> dpd [label="x"]; dpd -> pa [label="u"]; pa -> fb [label="y"]; fb -> al [label="y_fb"]; al -> ila [label="aligned y"]; ila -> dpd [label="coefficients\n(AXI-Lite, shadow bank + swap)", constraint=false, color="#b8561a"];
+ sel -> ila [style=dashed, label="when / which model"]; al -> sel [style=dashed]; }

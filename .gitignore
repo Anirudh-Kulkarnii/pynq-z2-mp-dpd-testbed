@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/*
+!build/.gitkeep
+*.vvp
+*.log
+.venv/
+.ipynb_checkpoints/

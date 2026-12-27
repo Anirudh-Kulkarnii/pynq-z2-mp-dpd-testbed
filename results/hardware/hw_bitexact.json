@@ -1,0 +1,71 @@
+{
+ "backend": "pynq-hardware",
+ "id": "0xd0d00001",
+ "latency_reg": 19,
+ "cases": [
+  {
+   "case": "identity",
+   "n": 1000,
+   "mismatches": 0,
+   "counters": {
+    "env": 0,
+    "basis": 0,
+    "out": 0,
+    "samples": 1000,
+    "swaps": 1
+   },
+   "golden": {
+    "env": 0,
+    "basis": 0,
+    "out": 0,
+    "samples": 1000
+   },
+   "counters_match": true,
+   "wall_s": 0.0008,
+   "result": "PASS"
+  },
+  {
+   "case": "trained",
+   "n": 4000,
+   "mismatches": 0,
+   "counters": {
+    "env": 0,
+    "basis": 0,
+    "out": 0,
+    "samples": 4000,
+    "swaps": 1
+   },
+   "golden": {
+    "env": 0,
+    "basis": 0,
+    "out": 0,
+    "samples": 4000
+   },
+   "counters_match": true,
+   "wall_s": 0.0007,
+   "result": "PASS"
+  },
+  {
+   "case": "stress",
+   "n": 4000,
+   "mismatches": 0,
+   "counters": {
+    "env": 0,
+    "basis": 81,
+    "out": 3688,
+    "samples": 4000,
+    "swaps": 1
+   },
+   "golden": {
+    "env": 0,
+    "basis": 81,
+    "out": 3688,
+    "samples": 4000
+   },
+   "counters_match": true,
+   "wall_s": 0.0007,
+   "result": "PASS"
+  }
+ ],
+ "all_pass": true
+}

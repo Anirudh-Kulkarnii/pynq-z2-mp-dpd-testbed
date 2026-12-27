@@ -1,0 +1,7 @@
+model: saleh
+alpha_a: 2.1587
+beta_a: 1.1517
+alpha_phi: 4.0033
+beta_phi: 9.1040
+ibo_db: 12.0
+a_ref: 0.931832   # = 1/sqrt(beta_a) nominal; held fixed under parameter drift
